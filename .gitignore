@@ -1,0 +1,12 @@
+Lexora-*.json
+*.pdf
+*.zip
+*.csv
+*.env
+.env*
+tmp/
+node_modules/
+__pycache__/
+notebook.txt
+index.json
+.DS_Store
