@@ -2,19 +2,18 @@
 
 **Offline English practice for Persian speakers and small study groups.**
 
-[Download Lexora.html](https://github.com/yousofrasouli82/lexora/raw/refs/heads/main/Lexora.html) · [راهنمای فارسی](README.fa.md) · [Run the tests](#development)
+[**Try Lexora**](https://yousofrasouli82.github.io/lexora/Lexora.html) · [Download Lexora.html](https://github.com/yousofrasouli82/lexora/raw/refs/heads/main/Lexora.html) · [راهنمای فارسی](README.fa.md) · [Run the tests](#development)
 
 Lexora combines flashcards, a 46-day study plan and a way to compare progress without uploading answers to a server. The entire app runs in one HTML file. It uses plain JavaScript, CSS and browser storage.
 
 ## Try it in two minutes
 
-1. Download **Lexora.html** using the link above. If GitHub shows the source, choose **Download raw file**.
-2. Open the saved file in a modern browser. On Android, use **Files → Downloads → Open with → Chrome**. If your file manager only offers a preview, try a desktop browser.
-3. Choose a learner slot. Switch between English and Persian with the language button.
-4. Open **Quiz → General quiz**. Miss a question, then open **Mistake quiz** to see it return.
-5. In **Words**, add a card or star a difficult one. Open **Cards** to practise recall before revealing the translation.
+1. Open [**Try Lexora**](https://yousofrasouli82.github.io/lexora/Lexora.html) in a modern browser.
+2. Choose a learner slot. Switch between English and Persian with the language button.
+3. Open **Quiz → General quiz**. Miss a question, then open **Mistake quiz** to see it return.
+4. In **Words**, add a card or star a difficult one. Open **Cards** to practise recall before revealing the translation.
 
-No installation, account, API key, textbook or internet connection is required after download. The Android experience depends on how the file manager handles local HTML and downloads.
+For offline use, download **Lexora.html** using the link above and open the saved file in a modern browser. If GitHub shows the source, choose **Download raw file**. On Android, use **Files → Downloads → Open with → Chrome**. If your file manager only offers a preview, try a desktop browser.
 
 ## Study plan
 
@@ -45,7 +44,7 @@ Assign each group member a different slot and use the same assignments on every 
 
 Use **Team → Import reports** for group updates. Use **Restore** only with your own trusted backups. JSON files are unencrypted. Keep them out of version control.
 
-Progress lives in the browser's local storage. Keep the same file path, browser and browser profile. Back up before moving the file, changing devices, clearing browser data or upgrading. The public edition uses a separate storage key and backup format from the original personal build.
+Progress lives in the browser's local storage. The online demo and the downloaded file store progress separately. For offline use, keep the same file path, browser and browser profile. Back up before moving the file, changing devices, clearing browser data or upgrading. The public edition uses a separate storage key and backup format from the original personal build.
 
 ## Development
 
